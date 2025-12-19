@@ -1,0 +1,46 @@
+Lecture 2 /  CoderArmy /  17/12/25
+
+CSS Box Model -- See Code - index.html / style.css
+This topic demand only practice practice practice
+
+Content -> Padding -> Border -> Margin
+
+Padding Ko Likhne ke tarike
+padding: 10px;  Agar yeh likhenge toh Chaaroo taraf se padding milegi 10px;
+padding: 10px 10px; Agar yeh likhenge toh sirf top and bottom se padding milegi 10px 10px;
+padding: 10px 20px 30px 40px ; Everthing moves clockwise - Top right bottom left
+padding-top: 10px; padding-bottom: 10px; padding-right: 10px; padding-left: 10px Apne Apne Direction me Badhenge
+
+Border Ko Likne ke Tarike
+border-width: 10px;
+border-style: solid;
+border-color: blueviolet;
+Border Shorthand = Border: 10px solid red; width style color
+border-top-right bottom left bhi ho jata hai 
+Border-radius:20px;
+
+Margin Ko Write karne ke tarike
+margin:10px ; Agar yeh likhenge toh Chaaroo taraf se margin milegi 10px;
+Margin: 10px 10px; Agar yeh likhenge toh sirf top and bottom se Margin milegi 10px 10px;
+Margin: 10px 20px 30px 40px ; Everthing moves clockwise - Top right bottom left
+Margin-top: 10px; padding-bottom: 10px; padding-right: 10px; padding-left: 10px Apne Apne Direction me Badhenge
+
+Inline ELement - anchor tag , span tag
+
+Block Element - h1 h2 h3 , p , div 
+-------------------------------------------------------------------------------------
+
+Span tag - To change the particular word or element css 
+<p> lorem ju jussy <span> rishabh </span> juuj hhy ggh hdudi </p>
+css- span {
+    color: blue
+}
+
+
+Universal Selector - "*"- To default the setting of page
+like - *{
+    margin : 0px;
+    padding : 0px;
+}
+
+
